@@ -1,0 +1,5 @@
+torch==2.12.0
+numpy>=1.26
+scipy>=1.11
+numba>=0.60
+scikit-learn>=1.4
